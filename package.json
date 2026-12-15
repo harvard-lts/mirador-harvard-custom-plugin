@@ -5,7 +5,7 @@
   "keywords": [
     "react-component"
   ],
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "mirador-harvard-custom-plugin React component",
   "module": "dist/es/index.js",
   "files": [
